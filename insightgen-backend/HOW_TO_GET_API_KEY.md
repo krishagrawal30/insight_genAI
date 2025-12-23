@@ -1,5 +1,5 @@
 # How to Get a Valid Google AI Studio API Key
-
+## Krish agrawal
 ## Your Current Issue
 Your API key `AIzaSyBtEH131ec-qO8dIaqS6o6M-jJLq4Ns7FA` is not working with Gemini models.
 
